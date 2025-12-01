@@ -5,23 +5,23 @@ import { Linkedin, Twitter } from "lucide-react";
 const Team = () => {
   const team = [
     {
-      name: "Sarah Chen",
-      role: "CEO & Co-founder",
+      name: "steven mpiokolo divinga",
+      role: "directeur de resource humaine .",
       bio: "15 ans d'expérience dans la tech et l'entrepreneuriat. Passionnée par l'innovation digitale.",
       initials: "SC",
       color: "from-blue-500 to-cyan-500",
     },
     {
-      name: "Marc Dubois",
-      role: "CTO & Co-founder",
-      bio: "Expert en architecture logicielle et IA. Ancien lead developer chez des startups à succès.",
+      name: "icy joel",
+      role: "CTO & Co-fondateur",
+      bio: "Expert en developement web, en science de donnnee et intelligence artificiel ..",
       initials: "MD",
       color: "from-purple-500 to-pink-500",
     },
     {
-      name: "Aisha Patel",
-      role: "Head of Design",
-      bio: "Designer UX/UI primée avec une vision créative unique et centrée utilisateur.",
+      name: "Makali ntamwengue BOB",
+      role: "Directeur de marketing",
+      bio: "Spécialiste en gestion de produit avec un focus sur l'expérience utilisateur optimale.",
       initials: "AP",
       color: "from-emerald-500 to-teal-500",
     },
