@@ -39,19 +39,19 @@ const Contact = () => {
     {
       icon: Mail,
       title: "Email",
-      content: "contact@globalrise-digital.com",
-      link: "mailto:contact@globalrise-digital.com",
+      content: "globalrisedigital@gmail.com",
+      link: "globalrisedigital@gmail.com",
     },
     {
       icon: Phone,
       title: "Téléphone",
-      content: "+33 1 23 45 67 89",
-      link: "tel:+33123456789",
+      content: "+243 973806100",
+      link: "tel:+243 973806100",
     },
     {
       icon: MapPin,
       title: "Adresse",
-      content: "15 Rue de la Paix, 75002 Paris, France",
+      content: "1 Rue industrielle ,limete, 8Bis kinshasa, RDC",
       link: "https://maps.google.com",
     },
   ];
